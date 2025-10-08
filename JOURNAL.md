@@ -10,7 +10,7 @@ This is my journal of the design and building process of **SpinCycle**.
 You can view this journal in more detail on **Hack Club Blueprint** [here](https://blueprint.hackclub.com/projects/281).
 
 
-## 10/8/2025 - Started CAD Work  
+## 10/8/2025 10 AM - Started CAD Work  
 
 Today was pretty much the whole start of my new project. I wanted to try and make a small, bowling ball spinner that's able to be carried around and just mobile powered.I do bowling a lot and I also have to clean my bowling equipment just as often, so having something that makes cleaning a 16 pound ball a lot easier will be a super good thing for me to have.
 
@@ -19,4 +19,16 @@ I started out with the idea of a five bearing holder, but instead of the last be
 ![Screenshot 2025-10-08 12.18.02 AM.png](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA0MCwicHVyIjoiYmxvYl9pZCJ9fQ==--d18c0990a9c02038ad2196a708c4bddbc0d8164b/Screenshot%202025-10-08%2012.18.02%20AM.png)
 
 ![Screenshot 2025-10-08 12.17.24 AM.png](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA0MSwicHVyIjoiYmxvYl9pZCJ9fQ==--a3c8e3a4d3e28094a01d861ba680912a938c4f1f/Screenshot%202025-10-08%2012.17.24%20AM.png)  
+
+## 10/8/2025 11 PM - Continued making CAD Design  
+
+Today was a pretty rough day, I tried to igure out how to tilt planes on onshape, but since theres so many different tilted parts, the whole thing really didn't want to work for me. I ended up spending a lot of time finding the parts that I was going to use for the spinner, I'm still looking for a motor to power the whole thing, but I ended up finding good rolling ball casters to actually spin the ball, here's to hoping they don't rust up on me when I actually get them. So far it's looking good, I'll just have to figure out later how to connect the pieces together in order to create a solid body where I can then make all the holes for my bearings.
+
+
+![Screenshot 2025-10-08 1.35.30 PM.png](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTEzNiwicHVyIjoiYmxvYl9pZCJ9fQ==--ebe35c305106326bb829e5d957871c13f4ff8daa/Screenshot%202025-10-08%201.35.30%20PM.png)
+
+![Screenshot 2025-10-08 1.35.37 PM.png](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTEzNywicHVyIjoiYmxvYl9pZCJ9fQ==--3255f148973fe26d38ed846c908cd4013acec4d9/Screenshot%202025-10-08%201.35.37%20PM.png)
+
+![Screenshot 2025-10-08 1.35.44 PM.png](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTEzOCwicHVyIjoiYmxvYl9pZCJ9fQ==--35ab274e4aef2088f8ea25ec22442f83f9e18152/Screenshot%202025-10-08%201.35.44%20PM.png)
+  
 
