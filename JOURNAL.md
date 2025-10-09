@@ -32,3 +32,11 @@ Today was a pretty rough day, I tried to igure out how to tilt planes on onshape
 ![Screenshot 2025-10-08 1.35.44 PM.png](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTEzOCwicHVyIjoiYmxvYl9pZCJ9fQ==--35ab274e4aef2088f8ea25ec22442f83f9e18152/Screenshot%202025-10-08%201.35.44%20PM.png)
   
 
+## 10/9/2025 - Adding more detail to CAD  
+
+So I finally figured out how to connect all the floating pieces together. I played around with the tolerances a little bit, it looks like I'll have to make the holes a little bit bigger for the casters but other than that the whole base of the project is looking good. *Yayyy midnight CADing ;)* I found a model of a caster on GrabCAD so I'll be using that, I also made my own model of a bowling ball just based on standard measurements so hopefully everything will measure out correctly, tomorrow I'll probably add more of the casters and then finally start figuring out all of the electrical stuff, should be quick!
+
+![Screenshot 2025-10-08 11.49.35 PM.png](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTE3NiwicHVyIjoiYmxvYl9pZCJ9fQ==--4b1eb2271d2af436474e73987f2ba360a92d1ba9/Screenshot%202025-10-08%2011.49.35%20PM.png)
+![Screenshot 2025-10-08 11.49.48 PM.png](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTE3NywicHVyIjoiYmxvYl9pZCJ9fQ==--941a0a21e8c53f2e37c3595c3b6d6fa1bf5763d1/Screenshot%202025-10-08%2011.49.48%20PM.png)
+  
+
